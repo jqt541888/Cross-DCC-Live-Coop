@@ -1,0 +1,5 @@
+{
+  "name": "CrossCoop.Runtime",
+  "rootNamespace": "CrossCoop",
+  "autoReferenced": true
+}

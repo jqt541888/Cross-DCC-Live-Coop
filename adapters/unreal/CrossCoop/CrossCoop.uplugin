@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Cross-DCC Live Coop",
+  "Description": "Portable editor collaboration with Blender, Maya, 3ds Max, Unity, and ZBrush.",
+  "Category": "Collaboration",
+  "CreatedBy": "Cross-DCC Live Coop Contributors",
+  "CanContainContent": true,
+  "IsBetaVersion": true,
+  "EnabledByDefault": false,
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    }
+  ]
+}

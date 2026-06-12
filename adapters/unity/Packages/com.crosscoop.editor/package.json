@@ -1,0 +1,10 @@
+{
+  "name": "com.crosscoop.editor",
+  "version": "0.1.0",
+  "displayName": "Cross-DCC Live Coop",
+  "description": "Editor collaboration with Blender, Maya, 3ds Max, Unreal Engine, and ZBrush.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Cross-DCC Live Coop Contributors"
+  }
+}

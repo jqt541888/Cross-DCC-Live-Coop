@@ -1,0 +1,7 @@
+{
+  "name": "CrossCoop.Editor",
+  "rootNamespace": "CrossCoop.Editor",
+  "references": ["CrossCoop.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

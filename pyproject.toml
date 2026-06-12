@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crossdcc-live-coop"
+version = "0.1.0"
+description = "Host-neutral live collaboration for DCC and game editors"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Cross-DCC Live Coop Contributors" }]
+
+[project.scripts]
+crosscoop-server = "crosscoop.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crosscoop*"]
